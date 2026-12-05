@@ -1,0 +1,969 @@
+[
+ {
+  "id": "O-0001",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-254",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-474",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 2,
+  "shipping": 0,
+  "delivered_on": "2026-11-08"
+ },
+ {
+  "id": "O-0002",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-664",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "electronics"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 2,
+  "shipping": 0,
+  "delivered_on": "2026-11-08"
+ },
+ {
+  "id": "O-0003",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-670",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "electronics"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 1,
+  "shipping": 39000,
+  "delivered_on": "2026-11-27"
+ },
+ {
+  "id": "O-0004",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-285",
+    "price": 19900,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-199",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-608",
+    "price": 899000,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 1,
+  "shipping": 0,
+  "delivered_on": "2026-11-26"
+ },
+ {
+  "id": "O-0005",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-815",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 1,
+  "shipping": 39000,
+  "delivered_on": "2026-11-03"
+ },
+ {
+  "id": "O-0006",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-624",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "electronics"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 0,
+  "shipping": 39000,
+  "delivered_on": "2026-11-03"
+ },
+ {
+  "id": "O-0007",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-686",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-693",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-585",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 1,
+  "shipping": 0,
+  "delivered_on": "2026-11-15"
+ },
+ {
+  "id": "O-0008",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-272",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-323",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-15"
+ },
+ {
+  "id": "O-0009",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-662",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-823",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "electronics"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-08"
+ },
+ {
+  "id": "O-0010",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-338",
+    "price": 19900,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-388",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-724",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 2,
+  "shipping": 29000,
+  "delivered_on": "2026-11-13"
+ },
+ {
+  "id": "O-0011",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-206",
+    "price": 349000,
+    "qty": 2,
+    "weight_g": 150,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-168",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-01"
+ },
+ {
+  "id": "O-0012",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-254",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-172",
+    "price": 49900,
+    "qty": 12,
+    "weight_g": 2300,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-749",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "gift-card"
+   }
+  ],
+  "promo": null,
+  "customer_level": 2,
+  "shipping": 29000,
+  "delivered_on": "2026-11-16"
+ },
+ {
+  "id": "O-0013",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-419",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-858",
+    "price": 129000,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 1,
+  "shipping": 0,
+  "delivered_on": "2026-11-23"
+ },
+ {
+  "id": "O-0014",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-127",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-630",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-645",
+    "price": 899000,
+    "qty": 12,
+    "weight_g": 900,
+    "category": "electronics"
+   }
+  ],
+  "promo": null,
+  "customer_level": 2,
+  "shipping": 39000,
+  "delivered_on": "2026-11-26"
+ },
+ {
+  "id": "O-0015",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-304",
+    "price": 899000,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 2,
+  "shipping": 29000,
+  "delivered_on": "2026-11-07"
+ },
+ {
+  "id": "O-0016",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-719",
+    "price": 129000,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-182",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-301",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 0,
+  "shipping": 39000,
+  "delivered_on": "2026-11-04"
+ },
+ {
+  "id": "O-0017",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-901",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-908",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "gift-card"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-05"
+ },
+ {
+  "id": "O-0018",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-254",
+    "price": 899000,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "gift-card"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-01"
+ },
+ {
+  "id": "O-0019",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-765",
+    "price": 19900,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-992",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-317",
+    "price": 129000,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "digital"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 2,
+  "shipping": 0,
+  "delivered_on": "2026-11-02"
+ },
+ {
+  "id": "O-0020",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-462",
+    "price": 349000,
+    "qty": 12,
+    "weight_g": 2300,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-644",
+    "price": 49900,
+    "qty": 12,
+    "weight_g": 150,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-895",
+    "price": 49900,
+    "qty": 12,
+    "weight_g": 150,
+    "category": "electronics"
+   }
+  ],
+  "promo": null,
+  "customer_level": 2,
+  "shipping": 39000,
+  "delivered_on": "2026-11-24"
+ },
+ {
+  "id": "O-0021",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-669",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 29000,
+  "delivered_on": "2026-11-02"
+ },
+ {
+  "id": "O-0022",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-619",
+    "price": 349000,
+    "qty": 12,
+    "weight_g": 150,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 0,
+  "shipping": 39000,
+  "delivered_on": "2026-11-09"
+ },
+ {
+  "id": "O-0023",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-620",
+    "price": 899000,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-672",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 2,
+  "shipping": 29000,
+  "delivered_on": "2026-11-03"
+ },
+ {
+  "id": "O-0024",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-346",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-902",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-359",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 0,
+  "shipping": 39000,
+  "delivered_on": "2026-11-27"
+ },
+ {
+  "id": "O-0025",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-265",
+    "price": 349000,
+    "qty": 12,
+    "weight_g": 2300,
+    "category": "digital"
+   }
+  ],
+  "promo": null,
+  "customer_level": 1,
+  "shipping": 29000,
+  "delivered_on": "2026-11-03"
+ },
+ {
+  "id": "O-0026",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-474",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-820",
+    "price": 19900,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-624",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 1,
+  "shipping": 0,
+  "delivered_on": "2026-11-25"
+ },
+ {
+  "id": "O-0027",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-376",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "VIP15",
+  "customer_level": 2,
+  "shipping": 39000,
+  "delivered_on": "2026-11-11"
+ },
+ {
+  "id": "O-0028",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-385",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 29000,
+  "delivered_on": "2026-11-03"
+ },
+ {
+  "id": "O-0029",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-976",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-564",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-736",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-07"
+ },
+ {
+  "id": "O-0030",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-743",
+    "price": 129000,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-556",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "digital"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 0,
+  "shipping": 0,
+  "delivered_on": "2026-11-01"
+ },
+ {
+  "id": "O-0031",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-617",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-557",
+    "price": 19900,
+    "qty": 2,
+    "weight_g": 2300,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-618",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "digital"
+   }
+  ],
+  "promo": null,
+  "customer_level": 2,
+  "shipping": 29000,
+  "delivered_on": "2026-11-02"
+ },
+ {
+  "id": "O-0032",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-114",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "electronics"
+   }
+  ],
+  "promo": null,
+  "customer_level": 2,
+  "shipping": 39000,
+  "delivered_on": "2026-11-22"
+ },
+ {
+  "id": "O-0033",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-713",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "gift-card"
+   },
+   {
+    "sku": "SKU-289",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 1,
+  "shipping": 39000,
+  "delivered_on": "2026-11-11"
+ },
+ {
+  "id": "O-0034",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-135",
+    "price": 129000,
+    "qty": 1,
+    "weight_g": 900,
+    "category": "electronics"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 2,
+  "shipping": 0,
+  "delivered_on": "2026-11-16"
+ },
+ {
+  "id": "O-0035",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-614",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-370",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "default"
+   }
+  ],
+  "promo": null,
+  "customer_level": 1,
+  "shipping": 29000,
+  "delivered_on": "2026-11-21"
+ },
+ {
+  "id": "O-0036",
+  "shop": "S-3",
+  "items": [
+   {
+    "sku": "SKU-186",
+    "price": 899000,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "gift-card"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 0,
+  "shipping": 29000,
+  "delivered_on": "2026-11-24"
+ },
+ {
+  "id": "O-0037",
+  "shop": "S-1",
+  "items": [
+   {
+    "sku": "SKU-758",
+    "price": 49900,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-636",
+    "price": 899000,
+    "qty": 12,
+    "weight_g": 150,
+    "category": "electronics"
+   },
+   {
+    "sku": "SKU-187",
+    "price": 19900,
+    "qty": 1,
+    "weight_g": 400,
+    "category": "digital"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 2,
+  "shipping": 39000,
+  "delivered_on": "2026-11-02"
+ },
+ {
+  "id": "O-0038",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-119",
+    "price": 899000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-103",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-863",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 150,
+    "category": "digital"
+   }
+  ],
+  "promo": null,
+  "customer_level": 0,
+  "shipping": 39000,
+  "delivered_on": "2026-11-21"
+ },
+ {
+  "id": "O-0039",
+  "shop": "S-2",
+  "items": [
+   {
+    "sku": "SKU-605",
+    "price": 349000,
+    "qty": 1,
+    "weight_g": 2300,
+    "category": "digital"
+   },
+   {
+    "sku": "SKU-885",
+    "price": 19900,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "default"
+   }
+  ],
+  "promo": "WELCOME10",
+  "customer_level": 1,
+  "shipping": 39000,
+  "delivered_on": "2026-11-24"
+ },
+ {
+  "id": "O-0040",
+  "shop": "S-4",
+  "items": [
+   {
+    "sku": "SKU-411",
+    "price": 899000,
+    "qty": 12,
+    "weight_g": 400,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-593",
+    "price": 19900,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "default"
+   },
+   {
+    "sku": "SKU-808",
+    "price": 49900,
+    "qty": 2,
+    "weight_g": 900,
+    "category": "digital"
+   }
+  ],
+  "promo": "SPRING500",
+  "customer_level": 2,
+  "shipping": 0,
+  "delivered_on": "2026-11-18"
+ }
+]

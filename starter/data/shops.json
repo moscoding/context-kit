@@ -1,0 +1,26 @@
+[
+ {
+  "id": "S-1",
+  "name": "Чайная лавка",
+  "plan": "standard",
+  "utc_offset": 3
+ },
+ {
+  "id": "S-2",
+  "name": "Велозапчасти 54",
+  "plan": "premium",
+  "utc_offset": 7
+ },
+ {
+  "id": "S-3",
+  "name": "Книжный на Светланской",
+  "plan": "standard",
+  "utc_offset": 10
+ },
+ {
+  "id": "S-4",
+  "name": "Балтийский янтарь",
+  "plan": "premium",
+  "utc_offset": 2
+ }
+]
